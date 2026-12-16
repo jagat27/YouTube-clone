@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Watch Video</title>
+
+<style>
+
+body{
+    background:#181818;
+    color:white;
+    text-align:center;
+    margin:40px;
+    font-family:Arial;
+}
+
+video{
+    width:80%;
+    max-width:1000px;
+}
+
+</style>
+
+</head>
+<body>
+
+<h2>Video Player</h2>
+
+<video id="player" controls autoplay></video>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+
+const id = params.get("id");
+
+document.getElementById("player").src =
+    `http://localhost:8080/videos/play/${id}`;
+
+</script>
+
+</body>
+</html>

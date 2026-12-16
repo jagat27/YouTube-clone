@@ -1,0 +1,217 @@
+.upload-page {
+    min-height: 100vh;
+    background: #0f0f0f;
+    color: white;
+}
+
+
+/* Top navigation */
+
+.top-bar {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 40px;
+
+    background: #181818;
+    border-bottom: 1px solid #303030;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+.logo-red {
+    color: #ff0000;
+    font-size: 25px;
+}
+
+
+.logo-text {
+    color: white;
+}
+
+
+.home-button {
+    padding: 9px 18px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #272727;
+    color: white;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+
+.home-button:hover {
+    background: #3a3a3a;
+}
+
+
+/* Upload area */
+
+.upload-container {
+    display: flex;
+    justify-content: center;
+
+    padding-top: 70px;
+}
+
+
+.upload-card {
+    width: 500px;
+
+    padding: 35px;
+
+    background: #181818;
+
+    border: 1px solid #303030;
+    border-radius: 12px;
+}
+
+
+.upload-card h1 {
+    margin: 0;
+
+    font-size: 28px;
+}
+
+
+.upload-description {
+    margin-top: 8px;
+    margin-bottom: 30px;
+
+    color: #aaa;
+}
+
+
+/* Form */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 22px;
+}
+
+
+.form-group label {
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.form-group input[type="text"] {
+    padding: 12px;
+
+    border: 1px solid #444;
+    border-radius: 6px;
+
+    background: #0f0f0f;
+    color: white;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+
+.form-group input[type="text"]:focus {
+    border-color: #777;
+}
+
+
+.form-group input[type="file"] {
+    padding: 12px;
+
+    border: 1px dashed #555;
+    border-radius: 6px;
+
+    background: #101010;
+    color: #ccc;
+
+    cursor: pointer;
+}
+
+
+/* Selected file */
+
+.file-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    margin-bottom: 22px;
+    padding: 12px;
+
+    background: #222;
+    border-radius: 6px;
+
+    font-size: 13px;
+
+    color: #aaa;
+}
+
+
+.file-info strong {
+    color: white;
+}
+
+
+/* Upload button */
+
+.upload-button {
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #ff0000;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+.upload-button:hover {
+    background: #cc0000;
+}
+
+
+.upload-button:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+
+/* Message */
+
+.upload-message {
+    margin-top: 18px;
+
+    text-align: center;
+
+    color: #ccc;
+}

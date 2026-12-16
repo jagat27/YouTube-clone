@@ -1,0 +1,193 @@
+/* =========================
+   Home Page
+========================= */
+
+.home-page {
+    min-height: 100vh;
+    background: #0f0f0f;
+    color: white;
+}
+
+
+/* =========================
+   Main Content
+========================= */
+
+.content {
+    display: flex;
+    min-height: calc(100vh - 64px);
+}
+
+
+/* =========================
+   Sidebar
+========================= */
+
+.sidebar {
+    width: 220px;
+    flex-shrink: 0;
+
+    padding: 25px 15px;
+
+    background: #181818;
+    border-right: 1px solid #303030;
+}
+
+.sidebar h3 {
+    margin: 0 0 20px 10px;
+
+    font-size: 16px;
+    color: #aaa;
+}
+
+.sidebar a {
+    display: block;
+
+    padding: 12px 15px;
+    margin-bottom: 5px;
+
+    border-radius: 6px;
+
+    color: #ddd;
+    text-decoration: none;
+
+    font-size: 15px;
+}
+
+.sidebar a:hover {
+    background: #272727;
+    color: white;
+}
+
+
+/* =========================
+   Video Grid
+========================= */
+
+.video-grid {
+    flex: 1;
+
+    display: grid;
+
+    /*
+       Automatically create as many columns
+       as can fit on the screen.
+    */
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(280px, 1fr)
+    );
+
+    gap: 25px;
+
+    padding: 30px;
+
+    align-content: start;
+}
+
+
+/* =========================
+   Video Card
+========================= */
+
+.video-card {
+    min-width: 0;
+
+    cursor: pointer;
+}
+
+
+.video-card video {
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    display: block;
+
+    object-fit: cover;
+
+    background: #000;
+
+    border-radius: 8px;
+}
+
+
+.video-card h4 {
+    margin: 10px 2px 5px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    color: #fff;
+}
+
+
+/* =========================
+   Loading / Error
+========================= */
+
+.video-grid > p {
+    font-size: 16px;
+    color: #aaa;
+}
+
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 180px;
+    }
+
+    .video-grid {
+        grid-template-columns: repeat(
+            auto-fill,
+            minmax(240px, 1fr)
+        );
+
+        padding: 20px;
+        gap: 20px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .content {
+        display: block;
+    }
+
+    .sidebar {
+        width: auto;
+
+        display: flex;
+        align-items: center;
+
+        overflow-x: auto;
+
+        padding: 10px;
+    }
+
+    .sidebar h3 {
+        display: none;
+    }
+
+    .sidebar a {
+        white-space: nowrap;
+
+        margin: 0 5px;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+
+        padding: 15px;
+    }
+
+}
